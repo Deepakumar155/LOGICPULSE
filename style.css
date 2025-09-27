@@ -1,0 +1,73 @@
+/* ---------- Reset ---------- */
+* {margin:0; padding:0; box-sizing:border-box; font-family:"Poppins", sans-serif;}
+body {line-height:1.6; color:#333; background:#f9f9f9;}
+a {text-decoration:none;}
+ul {list-style:none;}
+
+/* ---------- Navbar ---------- */
+.navbar {display:flex; justify-content:space-between; align-items:center; padding:20px 5%; background:#fff; position:sticky; top:0; z-index:1000; box-shadow:0 3px 10px rgba(0,0,0,0.1);}
+.logo {font-size:1.8rem; font-weight:700; color:#00adb5;}
+.logo span {color:#ff5a5f;}
+.nav-links {display:flex; gap:25px;}
+.nav-links li a {color:#333; font-weight:500; transition:0.3s;}
+.nav-links li a:hover, .nav-links li a.active {color:#00adb5;}
+.menu-toggle {display:none; font-size:2rem; cursor:pointer;}
+
+/* ---------- Hero ---------- */
+.hero {height:90vh; display:flex; justify-content:center; align-items:center; text-align:center; background:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat; color:#fff; position:relative;}
+.hero::after {content:""; position:absolute; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5);}
+.hero-content {position:relative; z-index:2; max-width:700px;}
+.hero h1 {font-size:3rem; margin-bottom:20px;}
+.hero p {font-size:1.2rem; margin-bottom:30px;}
+.btn {padding:12px 30px; background:#00adb5; color:#fff; border-radius:50px; transition:0.3s;}
+.btn:hover {background:#008a91; transform:scale(1.05);}
+
+/* ---------- Sections ---------- */
+section {padding:80px 5%; text-align:center;}
+.who-we-are h2, .services h2, .portfolio h2 {font-size:2.5rem; color:#00adb5; margin-bottom:20px;}
+.who-we-are p, .services p {font-size:1.1rem; color:#555; max-width:800px; margin:0 auto 50px;}
+
+/* ---------- Values Grid ---------- */
+.values-grid, .services-grid, .portfolio-grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:30px;}
+.value-card, .service-card, .portfolio-item {background:#fff; padding:30px; border-radius:15px; transition:0.3s; cursor:pointer;}
+.value-card i, .service-card i {font-size:2.5rem; margin-bottom:15px; color:#00adb5;}
+.value-card h3, .service-card h3 {margin-bottom:10px; font-size:1.3rem;}
+.value-card p, .service-card p {line-height:1.6; font-size:1rem;}
+.value-card:hover, .service-card:hover, .portfolio-item:hover {transform:translateY(-5px); box-shadow:0 10px 20px rgba(0,0,0,0.1);}
+
+/* Portfolio */
+.portfolio {background:#f0f2f5;}
+.portfolio-item img {width:100%; border-radius:10px;}
+.portfolio-item h3 {padding-top:10px; font-size:1.2rem;}
+
+/* CTA */
+.cta-strip {background:linear-gradient(135deg,whitesmoke); color:#00adb5; padding:80px 5%;}
+.cta-strip h2 {font-size:2.5rem; margin-bottom:25px;}
+.cta-strip .btn {background:skyblue; color:black; padding:15px 40px; font-size:1.2rem; border-radius:50px; transition:0.3s;}
+.cta-strip .btn:hover {transform:scale(1.05); background:orange;}
+
+/* Footer */
+footer {background:#1a1a2e; color:#fff; padding:25px 5%; text-align:center;}
+footer .social-links {margin-top:15px;}
+footer .social-links a {margin:0 10px; color:#fff; font-size:1.5rem; transition:0.3s;}
+footer .social-links a:hover {color:#00adb5;}
+
+/* ---------- Scroll Animations ---------- */
+.animate {opacity:0; transform:translateY(30px); transition:all 0.8s ease-out;}
+.animate.visible {opacity:1; transform:translateY(0);}
+
+/* ---------- Responsive ---------- */
+@media(max-width:992px){
+  .nav-links {position:absolute; top:80px; right:-100%; flex-direction:column; width:200px; background:#fff; padding:20px 0; box-shadow:0 3px 15px rgba(0,0,0,0.1);}
+  .nav-links.show {right:0;}
+  .menu-toggle {display:block;}
+}
+@media(max-width:768px){
+  .hero h1 {font-size:2.2rem;}
+  .hero p {font-size:1rem;}
+  section {padding:60px 5%;}
+}
+@media(max-width:480px){
+  .hero h1 {font-size:1.8rem;}
+  .hero p {font-size:0.9rem;}
+}
